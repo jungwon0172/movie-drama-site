@@ -421,3 +421,32 @@
   .digest ol, .digest ul{margin:0; padding-left:20px; font-size:13.5px; line-height:1.85; color:var(--ink-soft);}
   .digest li b{color:var(--ink);}
   .digest-src{font-size:11.5px; color:var(--ink-soft); opacity:.8; margin:10px 0 0; font-family:'JetBrains Mono', monospace;}
+
+  /* ================= SEO: 분류 페이지 / 모아보기 ================= */
+  .crumbs{font-family:'JetBrains Mono',monospace; font-size:12px; color:var(--ink-soft); margin:26px 0 14px;}
+  .crumbs a{color:var(--curtain); text-decoration:none;}
+  .crumbs a:hover{text-decoration:underline;}
+  .crumbs span{margin:0 8px; color:var(--line-strong);}
+  .cat-page h1{font-family:'Black Han Sans',sans-serif; font-size:32px; margin:0 0 18px; color:var(--ink); line-height:1.25;}
+  .cat-page h2{font-family:'Noto Serif KR',serif; font-weight:700; font-size:19px; margin:34px 0 14px; color:var(--ink);}
+  .cat-page h2 .cnt{font-family:'JetBrains Mono',monospace; font-size:11.5px; font-weight:400; color:var(--ink-soft); margin-left:8px;}
+  .cat-intro{max-width:760px;}
+  .cat-intro p{font-size:14px; line-height:1.9; color:var(--ink-soft); margin:0 0 10px;}
+  .cat-intro .cat-note a{color:var(--curtain);}
+  .cat-page .updated{font-size:11.5px; color:var(--ink-soft); margin-top:34px; padding-top:16px; border-top:1px solid var(--line);}
+  .browse{max-width:1100px; margin:30px auto 0; padding:22px 24px; background:var(--card); border:1px solid var(--line); border-radius:4px;}
+  .browse h2{font-family:'Noto Serif KR',serif; font-weight:700; font-size:18px; margin:0 0 6px; color:var(--ink);}
+  .browse-lead{font-size:13px; color:var(--ink-soft); margin:0 0 14px; line-height:1.7;}
+  .browse-group{display:flex; gap:14px; align-items:flex-start; padding:9px 0; border-top:1px dashed var(--line);}
+  .browse-group h3{flex:0 0 92px; margin:6px 0 0; font-family:'JetBrains Mono',monospace; font-size:11.5px; font-weight:500; color:var(--ink-soft); letter-spacing:.04em;}
+  .browse-group ul{list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; gap:8px;}
+  .browse-group li a, .browse-group li b{display:inline-block; padding:6px 12px; border:1px solid var(--line-strong); border-radius:999px; font-size:13px; text-decoration:none; color:var(--ink);}
+  .browse-group li a:hover{background:var(--marquee-bright); border-color:var(--marquee);}
+  .browse-group li b{background:var(--night); border-color:var(--night); color:var(--marquee-bright); font-weight:600;}
+  .cat-related{margin-top:42px;}
+  @media(max-width:600px){
+    .cat-page h1{font-size:25px;}
+    .browse-group{flex-direction:column; gap:6px;}
+    .browse-group h3{flex:none; margin:0;}
+    .browse{padding:18px 16px;}
+  }

@@ -1,6 +1,6 @@
 # 오늘의 상영표
 
-> 영화·드라마 추천 색인(한국어). 오래된 명작과 2026년 최신작 126편을 종류·시대·장르·OTT·배우로 좁혀 찾을 수 있는 개인 큐레이션 사이트입니다. 마지막 갱신: 2026-10-24.
+> 영화·드라마 추천 색인(한국어). 오래된 명작과 2026년 최신작 126편을 종류·시대·장르·OTT·배우로 좁혀 찾을 수 있는 개인 큐레이션 사이트입니다. 마지막 갱신: 2026-11-17.
 
 ## 이 사이트가 다루는 것
 - 영화 72편, 드라마 54편 (2026년 신작 44편 포함)
@@ -13,9 +13,29 @@
 - 극장 관객 수 출처: 영화진흥위원회 영화관입장권통합전산망(2026.10.23 기준). 시청률 출처: 닐슨코리아 집계를 인용한 언론 보도.
 
 ## 주요 페이지
-- [홈 — 전체 작품 목록과 필터](https://movie-drama-site.vercel.app/index.html): 작품별 카드와 FAQ
+- [홈 — 전체 작품 목록과 필터](https://movie-drama-site.vercel.app/): 작품별 카드와 FAQ
 - [소개 및 데이터 출처](https://movie-drama-site.vercel.app/about.html)
 - [문의](https://movie-drama-site.vercel.app/contact.html)
+
+## 분류별 페이지
+- [영화 추천 72편](https://movie-drama-site.vercel.app/c/kind-movie.html)
+- [드라마 추천 54편](https://movie-drama-site.vercel.app/c/kind-drama.html)
+- [2026년 신작 영화·드라마 44편](https://movie-drama-site.vercel.app/c/era-2026.html)
+- [드라마 영화·드라마 추천 50편](https://movie-drama-site.vercel.app/c/genre-drama.html)
+- [액션 영화·드라마 추천 23편](https://movie-drama-site.vercel.app/c/genre-action.html)
+- [범죄 영화·드라마 추천 23편](https://movie-drama-site.vercel.app/c/genre-crime.html)
+- [스릴러 영화·드라마 추천 14편](https://movie-drama-site.vercel.app/c/genre-thriller.html)
+- [로맨스 영화·드라마 추천 14편](https://movie-drama-site.vercel.app/c/genre-romance.html)
+- [멜로 영화·드라마 추천 12편](https://movie-drama-site.vercel.app/c/genre-melodrama.html)
+- [코미디 영화·드라마 추천 12편](https://movie-drama-site.vercel.app/c/genre-comedy.html)
+- [시대극 영화·드라마 추천 12편](https://movie-drama-site.vercel.app/c/genre-period.html)
+- [미스터리 영화·드라마 추천 9편](https://movie-drama-site.vercel.app/c/genre-mystery.html)
+- [넷플릭스 영화·드라마 추천 48편](https://movie-drama-site.vercel.app/c/ott-netflix.html)
+- [극장 개봉 영화 추천 19편](https://movie-drama-site.vercel.app/c/ott-theater.html)
+- [왓챠 영화·드라마 추천 19편](https://movie-drama-site.vercel.app/c/ott-watcha.html)
+- [웨이브 영화·드라마 추천 12편](https://movie-drama-site.vercel.app/c/ott-wavve.html)
+- [디즈니+ 영화·드라마 추천 10편](https://movie-drama-site.vercel.app/c/ott-disney-plus.html)
+- [티빙 영화·드라마 추천 9편](https://movie-drama-site.vercel.app/c/ott-tving.html)
 
 ## 전체 데이터(텍스트)
 - [llms-full.txt](https://movie-drama-site.vercel.app/llms-full.txt): 모든 작품의 연출·출연·장르·플랫폼·수치를 마크다운으로 정리
