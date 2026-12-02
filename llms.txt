@@ -1,9 +1,9 @@
 # 오늘의 상영표
 
-> 영화·드라마 추천 색인(한국어). 오래된 명작과 2026년 최신작 126편을 종류·시대·장르·OTT·배우로 좁혀 찾을 수 있는 개인 큐레이션 사이트입니다. 마지막 갱신: 2026-11-17.
+> 영화·드라마 추천 색인(한국어). 오래된 명작과 2026년 최신작 145편을 종류·시대·장르·OTT·배우로 좁혀 찾을 수 있는 개인 큐레이션 사이트입니다. 마지막 갱신: 2026-12-02.
 
 ## 이 사이트가 다루는 것
-- 영화 72편, 드라마 54편 (2026년 신작 44편 포함)
+- 영화 81편, 드라마 64편 (2026년 신작 63편 포함)
 - 작품별 연출·출연진·장르·시청 가능한 OTT/방송사·공개 수치(관객 수, 최고 시청률 등)
 
 ## 데이터 원칙
@@ -18,24 +18,24 @@
 - [문의](https://movie-drama-site.vercel.app/contact.html)
 
 ## 분류별 페이지
-- [영화 추천 72편](https://movie-drama-site.vercel.app/c/kind-movie.html)
-- [드라마 추천 54편](https://movie-drama-site.vercel.app/c/kind-drama.html)
-- [2026년 신작 영화·드라마 44편](https://movie-drama-site.vercel.app/c/era-2026.html)
-- [드라마 영화·드라마 추천 50편](https://movie-drama-site.vercel.app/c/genre-drama.html)
-- [액션 영화·드라마 추천 23편](https://movie-drama-site.vercel.app/c/genre-action.html)
-- [범죄 영화·드라마 추천 23편](https://movie-drama-site.vercel.app/c/genre-crime.html)
-- [스릴러 영화·드라마 추천 14편](https://movie-drama-site.vercel.app/c/genre-thriller.html)
-- [로맨스 영화·드라마 추천 14편](https://movie-drama-site.vercel.app/c/genre-romance.html)
+- [영화 추천 81편](https://movie-drama-site.vercel.app/c/kind-movie.html)
+- [드라마 추천 64편](https://movie-drama-site.vercel.app/c/kind-drama.html)
+- [2026년 신작 영화·드라마 63편](https://movie-drama-site.vercel.app/c/era-2026.html)
+- [드라마 영화·드라마 추천 52편](https://movie-drama-site.vercel.app/c/genre-drama.html)
+- [액션 영화·드라마 추천 25편](https://movie-drama-site.vercel.app/c/genre-action.html)
+- [범죄 영화·드라마 추천 25편](https://movie-drama-site.vercel.app/c/genre-crime.html)
+- [스릴러 영화·드라마 추천 18편](https://movie-drama-site.vercel.app/c/genre-thriller.html)
+- [로맨스 영화·드라마 추천 18편](https://movie-drama-site.vercel.app/c/genre-romance.html)
 - [멜로 영화·드라마 추천 12편](https://movie-drama-site.vercel.app/c/genre-melodrama.html)
-- [코미디 영화·드라마 추천 12편](https://movie-drama-site.vercel.app/c/genre-comedy.html)
-- [시대극 영화·드라마 추천 12편](https://movie-drama-site.vercel.app/c/genre-period.html)
-- [미스터리 영화·드라마 추천 9편](https://movie-drama-site.vercel.app/c/genre-mystery.html)
-- [넷플릭스 영화·드라마 추천 48편](https://movie-drama-site.vercel.app/c/ott-netflix.html)
-- [극장 개봉 영화 추천 19편](https://movie-drama-site.vercel.app/c/ott-theater.html)
+- [코미디 영화·드라마 추천 14편](https://movie-drama-site.vercel.app/c/genre-comedy.html)
+- [시대극 영화·드라마 추천 13편](https://movie-drama-site.vercel.app/c/genre-period.html)
+- [미스터리 영화·드라마 추천 11편](https://movie-drama-site.vercel.app/c/genre-mystery.html)
+- [넷플릭스 영화·드라마 추천 49편](https://movie-drama-site.vercel.app/c/ott-netflix.html)
+- [극장 개봉 영화 추천 28편](https://movie-drama-site.vercel.app/c/ott-theater.html)
 - [왓챠 영화·드라마 추천 19편](https://movie-drama-site.vercel.app/c/ott-watcha.html)
-- [웨이브 영화·드라마 추천 12편](https://movie-drama-site.vercel.app/c/ott-wavve.html)
+- [웨이브 영화·드라마 추천 13편](https://movie-drama-site.vercel.app/c/ott-wavve.html)
 - [디즈니+ 영화·드라마 추천 10편](https://movie-drama-site.vercel.app/c/ott-disney-plus.html)
-- [티빙 영화·드라마 추천 9편](https://movie-drama-site.vercel.app/c/ott-tving.html)
+- [티빙 영화·드라마 추천 11편](https://movie-drama-site.vercel.app/c/ott-tving.html)
 
 ## 전체 데이터(텍스트)
 - [llms-full.txt](https://movie-drama-site.vercel.app/llms-full.txt): 모든 작품의 연출·출연·장르·플랫폼·수치를 마크다운으로 정리

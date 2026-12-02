@@ -182,12 +182,12 @@
   .ticket:hover{transform:translateY(-3px); box-shadow:0 10px 22px rgba(28,26,23,0.12);}
   .ticket::after{
     content:"";
-    position:absolute; left:0; right:0; bottom:52px;
+    position:absolute; left:0; right:0; bottom:88px;
     border-top:2px dashed var(--line-strong);
   }
   .ticket::before{
     content:"";
-    position:absolute; left:-7px; bottom:45px;
+    position:absolute; left:-7px; bottom:81px;
     width:14px; height:14px; border-radius:50%;
     background:var(--paper);
     border:1px solid var(--line);
@@ -450,3 +450,14 @@
     .browse-group h3{flex:none; margin:0;}
     .browse{padding:18px 16px;}
   }
+
+  /* ================= 카드 하단 네이버 링크 ================= */
+  .t-plat{white-space:nowrap; flex-shrink:0; margin-left:8px;}
+  .t-links{margin-top:-2px; display:flex; justify-content:flex-end;}
+  .t-naver{
+    font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:.02em;
+    color:#02913f; text-decoration:none;
+    border:1px solid #03c75a; border-radius:999px; padding:4px 11px; background:transparent;
+    transition:background .15s ease,color .15s ease;
+  }
+  .t-naver:hover,.t-naver:focus-visible{background:#03c75a; color:#fff; outline:none;}
